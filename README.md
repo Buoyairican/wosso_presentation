@@ -43,7 +43,8 @@ takes the stage with its logo (slides 25 and 26).
 The deck was built with the `presentation-pipeline` Claude Code skill (Scrolline engine, Bang Motion art
 direction, onetake continuity). To rebuild: install the `scrolline-deck` and `presentation-pipeline` skills in
 `~/.claude/skills`, unzip `source.zip`, point `package.json`'s `scrolline` dependency at your
-`scrolline-deck` folder, then `npm install`, `python tools/generate_deck.py`, `npm run build`
+`scrolline-deck` folder, copy `tools/scrolline-patch/engine/*.js` over its `engine/` folder (fixes the layout
+after a window resize or entering fullscreen), then `npm install`, `python tools/generate_deck.py`, `npm run build`
 (and `npm run qa` for the Playwright checks). The slide content comes from `brief/content.json`, extracted
 word for word from the two PowerPoint files.
 

@@ -1,6 +1,6 @@
 # Professional Certifications for Engineering Students
 
-Workshop deck by Meriem & Hiba (part 1 and the closing slides 35–37) and Mohammed Youssef & Aymen (parts 2–4), ENSA Kénitra.
+Workshop deck by Meriem & Hiba (part 1 and the closing slides 34–36) and Mohammed Youssef & Aymen (parts 2–4), ENSA Kénitra.
 One self-contained file, `index.html`: it opens offline by double-click, 16:9, and the presenter moves
 between checkpoints with the keyboard while the camera travels along one route map.
 
@@ -19,9 +19,9 @@ between checkpoints with the keyboard while the camera travels along one route m
 | N | speaker notes panel (Meriem & Hiba's script) — for rehearsal |
 | mouse wheel | scrub the camera along the route |
 
-Open at a given slide: `index.html?stop=s22-ya08` (checkpoint names are `sNN-…`, NN = slide number).
-Slides 3, 22 and 23 have two checkpoints: the verdicts appear on the second press (slide 3) and the quote
-takes the stage with its logo (slides 22 and 23).
+Open at a given slide: `index.html?stop=s21-ya08` (checkpoint names are `sNN-…`, NN = slide number).
+Slides 3, 21 and 22 have two checkpoints: the verdicts appear on the second press (slide 3) and the quote
+takes the stage with its logo (slides 21 and 22).
 
 ## Put it online with GitHub Pages
 

@@ -96,31 +96,14 @@ MERIEM models the vote: "I picked Protect. Blue team. Hands up if you're with me
 Keep it hypothetical ("who would have"). No claims about what happened inside the CNSS.
 HANDOFF — HIBA: "I've picked my battlefield. What do I open tonight?" → MERIEM (clicks): "Two tabs." 
 
-## s13-mh13
-
-[13:30–16:00] MERIEM (Fortinet live) → HIBA (TryHackMe live) · Stage 1 starts free
-MERIEM (Fortinet live demo): training.fortinet.com → sign in → show the free fundamentals path. "Free courses that end in a free fundamentals certification. Your first credential costs nothing."
-HIBA (TryHackMe live demo, about 90 s): tryhackme.com → Join for Free → Continue with Google → username → dashboard → Pre Security path → start the first room's AttackBox. "That's a real machine running in your browser. Nothing to install."
-Both: "Scan the codes. You can be here tonight."
-MERIEM lands it: "One teaches you. One trains you."
-DEMO CHECKLIST:
-- Dedicated demo accounts, already logged in. Never a personal email on the projector.
-- A username ready, plus a spare.
-- A phone hotspot as backup.
-- A 60-second backup video for each demo.
-- Don't use the free AttackBox time on the morning of the talk.
-- Check the Fortinet certification requirements the week before (they changed in October 2025).
-No prices and no Premium talk on stage.
-HANDOFF — HIBA: "And everything after Stage 1? One last code." → MERIEM (clicks)
-
-## s14-mh14
+## s13-mh14
 
 [16:00–16:45] MERIEM · Your next move
 MERIEM: "Those two codes get you started. This one shows you the whole route: stages, roles, which certification fits which path and when." (10 seconds of silence while they scan) "We didn't come to give you a list. We came to give you a direction, and now you have one."
 BRIDGE: "And if your verb was Analyze, the next ten minutes are for you. Youssef, Aymen."
 The QR code and short URL are placeholders. The landing-page team supplies the final versions.
 
-## s35-mh15
+## s34-mh15
 
 [28:45–30:45] MERIEM → HIBA · Free partnerships ENSA Kénitra can sign
 MERIEM: "Three programs that cost the school nothing. Fortinet's Academic Partner Program: curriculum, and exam vouchers for students who score 80% or more on the pre-assessment. AWS Academy: cloud curriculum and Learner Labs. ENSA joins and nominates one faculty member. And the third one—"
@@ -128,7 +111,7 @@ HIBA: "—Red Hat Academy. No-cost membership for accredited schools, and half p
 Verify AWS Academy terms on AWS's page before the talk.
 HANDOFF — HIBA: "A school can open doors. But who walks through them? Let's look at our three candidates again." 
 
-## s36-mh16
+## s35-mh16
 
 [30:45–32:15] ALL FOUR · Back to the 3 CVs
 YOUSSEF (A): "Four certificates, one project. A good start, but no path yet."
@@ -137,7 +120,7 @@ HIBA: "Yes, that's me. Eight certificates, and I couldn't tell you what half of 
 AYMEN (B): "Only three, but all three match the role, and three projects use them. That's a path."
 MERIEM (callback to slide 03): "Remember the certification test? C had eight certificates. B had certifications." 
 
-## s37-mh17
+## s36-mh17
 
 [32:15–32:45] ALL FOUR · Wrap-up
 MERIEM: "Six things working together: foundation, technical skills, practice, projects, soft skills and relevant credentials."
